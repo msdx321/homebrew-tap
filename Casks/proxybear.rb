@@ -1,6 +1,6 @@
 cask "proxybear" do
-  version "1.4.0"
-  sha256 "ebe0e2be5806a073e38586b4a913631c1391d324ab3a587856c92dbe32d1a15f"
+  version "1.4.1"
+  sha256 "86687ca02dac39a552674bd5a45cd3b517b0a667828a88b050b85cb780b22101"
 
   url "https://github.com/msdx321/proxybear/releases/download/v#{version}/ProxyBear-#{version}.dmg"
   name "ProxyBear"
